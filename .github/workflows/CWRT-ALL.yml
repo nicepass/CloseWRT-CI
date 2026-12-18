@@ -6,9 +6,9 @@ name: CWRT-ALL
 
 #CI计划
 on:
-  #自动编译：每周一早上5:17（北京时间，分钟位错开整点，避开 GitHub 调度高峰）
+  #自动编译：每周三早上4:13（北京时间；周二 20:13 UTC，避开周一凌晨上游 fork 集中构建高峰与整点）
   schedule:
-    - cron: 17 21 * * 0
+    - cron: 13 20 * * 2
   #手动编译
   workflow_dispatch:
     inputs:

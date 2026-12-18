@@ -13,10 +13,10 @@ name: CWRT-2512
 
 #CI计划
 on:
-  #自动编译：与 CWRT-ALL.yml（24.10）保持一致 —— 每周一早上 5 点（UTC-8）
-  #  cron 31 21 * * 0 是 UTC 周日 21:31 = 北京时间周一 05:31（分钟位错开整点，避开 GitHub 调度高峰）
+  #自动编译：与 CWRT-ALL.yml（24.10）同日错峰 —— 每周三早上 4:37（北京时间）
+  #  cron 37 20 * * 2 是 UTC 周二 20:37 = 北京时间周三 04:37（与 CWRT-ALL 错开分钟，避开整点）
   schedule:
-    - cron: 31 21 * * 0
+    - cron: 37 20 * * 2
   #手动编译
   workflow_dispatch:
     inputs:

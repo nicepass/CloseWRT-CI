@@ -4,9 +4,9 @@
 name: Cache-Clean
 
 on:
-  #自动清理：每周一早上4:13（北京时间，分钟位错开整点，避开 GitHub 调度高峰）
+  #自动清理：每周三早上3:53（北京时间；周二 19:53 UTC，在当日编译前清缓存）
   schedule:
-    - cron: 13 20 * * 0
+    - cron: 53 19 * * 2
   #手动清理
   workflow_dispatch:
 
